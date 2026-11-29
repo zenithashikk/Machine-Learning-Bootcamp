@@ -105,27 +105,6 @@ The pipeline guarantees that preprocessing parameters are learned strictly from 
 - Seaborn
 - Scikit-learn
 
-## Main Libraries Used
-
-```python
-import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
-import seaborn as sns
-
-from sklearn.model_selection import (
-    train_test_split,
-    KFold,
-    StratifiedKFold,
-    cross_val_score
-)
-
-from sklearn.preprocessing import StandardScaler, OneHotEncoder
-from sklearn.impute import SimpleImputer
-from sklearn.compose import ColumnTransformer
-from sklearn.pipeline import Pipeline
-from sklearn.linear_model import LogisticRegression
-```
 ## Key Takeaways
 
 - Never evaluate a model using data it has already seen during training.

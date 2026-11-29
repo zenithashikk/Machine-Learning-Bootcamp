@@ -4,11 +4,11 @@
 
 This lesson covers how to divide datasets correctly, evaluate machine learning models fairly, and prevent information from leaking into the training process.
 
-The accompanying Jupyter Notebook demonstrates train-test splitting, three-way validation workflows, stratified sampling, cross-validation, imbalanced classification, and Scikit-learn preprocessing pipelines.
+The notebook covers train-test splitting, three-way validation workflows, stratified sampling, cross-validation, imbalanced classification, and Scikit-learn preprocessing pipelines.
 
 ## Learning Objectives
 
-By the end of this class, you should understand:
+By the end of this class,
 
 - Why testing a model on training data produces unreliable results
 - How to separate data into training, validation, and test sets
@@ -126,18 +126,6 @@ from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.linear_model import LogisticRegression
 ```
-
-## How to Run
-
-1. Open the Jupyter Notebook in Jupyter Notebook, JupyterLab, Google Colab, or VS Code.
-2. Install the required Python libraries:
-
-```bash
-pip install numpy pandas matplotlib seaborn scikit-learn
-```
-
-3. Run the cells from top to bottom.
-
 ## Key Takeaways
 
 - Never evaluate a model using data it has already seen during training.

@@ -16,16 +16,6 @@ This folder covers key concepts for evaluating classification models using the l
 - Bias and variance
 - Overfitting and underfitting
 
-## Getting Started
-
-Open the notebook in Jupyter Notebook, JupyterLab, VS Code, or Google Colab, then run the cells in order:
-
-```bash
-jupyter notebook classification_metrics_roc_auc_bias_variance.ipynb
-```
-
-Make sure the dataset remains in this folder so the notebook can find `loan_data.csv` correctly.
-
 ## Dataset
 
 `loan_data.csv` contains the loan-related data used for classification experiments and model-performance analysis.
